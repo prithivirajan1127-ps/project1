@@ -12,3 +12,5 @@ print(" Add = " ,sum)
 mul = num1 * num2 
 
 print(" Multiply = " ,mul)
+
+print(" Thanks ")
